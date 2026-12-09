@@ -3,13 +3,11 @@
 
 <img align="right" alt="Coading" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
-- 🔭 I’m currently working on [GetnGo](https://github.com/AbhinavSenGitHub/Getngo)
+- 🔭 I’m currently working on [WorkOS](https://abhinavsen.com/workos)
 
-- 🌱 I’m currently learning **Python**
+- 🌐 Here is my project link [abhinavsen.com](https://abhinavsen.com/)
 
-- 🌐 Here is my project link [E-commerce](https://ecommerce-backend-sigma-eight.vercel.app/login)
-
-- 💬 Ask me about **JAVA, MERN**
+- 💬 Ask me about Full-Stack Development, AI & Automation 🚀
 
 - 📫 How to reach me **abhinavsen413@gmail.com**
 
